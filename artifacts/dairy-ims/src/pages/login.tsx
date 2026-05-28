@@ -44,6 +44,7 @@ export default function Login() {
       { data: values },
       {
         onSuccess: (data) => {
+          localStorage.setItem("auth_token", data.token);
           queryClient.clear();
           setLocation("/dashboard");
         },

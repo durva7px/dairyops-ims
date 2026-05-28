@@ -27,6 +27,7 @@ export function AppLayout({ children }: { children: React.ReactNode }) {
   const handleLogout = () => {
     logout.mutate(undefined, {
       onSuccess: () => {
+        localStorage.removeItem("auth_token");
         queryClient.clear();
         setLocation("/login");
       }
