@@ -15,6 +15,11 @@ Built with a scalable monorepo architecture using **pnpm workspaces**, **React**
 * Machine status breakdown
 * Recent activity feed
 
+<img width="1917" height="911" alt="image" src="https://github.com/user-attachments/assets/2ba31a8f-3c92-4b50-bcb3-fb9d9d0e1b40" />
+<img width="1917" height="907" alt="image" src="https://github.com/user-attachments/assets/8398a13e-fef1-4147-a036-8aba4db0b3df" />
+<img width="1917" height="921" alt="image" src="https://github.com/user-attachments/assets/872d9451-236b-4d84-bd8d-f08ae4c86389" />
+
+
 ## 🏭 Machine Management
 
 Track dairy processing machinery including:
